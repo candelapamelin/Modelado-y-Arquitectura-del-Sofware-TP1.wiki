@@ -1,4 +1,4 @@
-**Nombre:**
+**Nombre: Candela Pamelin, Natalia Aberghina**
 **Rol:**
 **Nick de Github:**
 
